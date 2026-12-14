@@ -10,7 +10,7 @@ labels:
   - AI
   - Reflection
 ---
-<img class="rounded float-start pe-4" src="../img/AI Use Reflection/robot_emoji.png">
+<img class="rounded float-start pe-4" width="250px" src="../img/AI Use Reflection/robot_emoji.png">
 
 ## Introduction
 AI in education can be a useful tool, but like most tools, it's entirely up to the user to make the most use of it ethically and efficiently. When it comes to a class such as ICS314, AI can be useful when wrapping your own head around the documentation for something like Prisma starts to lead nowhere, having that extra something to guide you along can make all the difference. That's how I like to use AI. Even after I read through documentation and give the functions a couple tests, I still don't fully understand, that's when I go back and use an AI to help explain and provide examples while I try again. The AI I used for this is Deepseek.

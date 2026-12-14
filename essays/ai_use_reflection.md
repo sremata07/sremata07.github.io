@@ -10,7 +10,7 @@ labels:
   - AI
   - Reflection
 ---
-<img class="rounded float-start pe-4" src="../img/AI Use Reflection/robot_emoji.jpg">
+<img class="rounded float-start pe-4" src="../img/AI Use Reflection/robot_emoji.png">
 
 ## Introduction
 AI in education can be a useful tool, but like most tools, it's entirely up to the user to make the most use of it ethically and efficiently. When it comes to a class such as ICS314, AI can be useful when wrapping your own head around the documentation for something like Prisma starts to lead nowhere, having that extra something to guide you along can make all the difference. That's how I like to use AI. Even after I read through documentation and give the functions a couple tests, I still don't fully understand, that's when I go back and use an AI to help explain and provide examples while I try again. The AI I used for this is Deepseek.
@@ -40,7 +40,7 @@ AI in education can be a useful tool, but like most tools, it's entirely up to t
     No, I find it too counterproductive, especially if it writes something I don't understand, I don't want to then have to go through lengths to figure out what it wrote.
 12. Documenting code
     Sometimes as I feel I can not accurately describe what specically code is doing.
-13. Quality assurance e.g. “What’s wrong with this code <code here>” or “Fix the ESLint errors in <code here>”
+13. Quality assurance e.g. “What’s wrong with this code `<code here>`” or “Fix the ESLint errors in `<code here>`”
     No, because whatever errors I was thrown I could find an answer on StackOverflow.
 14. Other uses in ICS 314 not listed
     None, the list above covers everything.

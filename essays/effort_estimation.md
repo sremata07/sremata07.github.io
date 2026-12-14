@@ -9,7 +9,7 @@ labels:
   - Software Engineering
   - Final Project
 ---
-<img class="rounded float-start pe-4" src="../img/Effort Estimation/effort.jpg">
+<img class="rounded float-start pe-4" width="250px" src="../img/Effort Estimation/effort.jpg">
 
 ## What is effort estimation?
 When working on a long-term project, it's easy to lose motivation as things slow down, progress seems to halt, and maybe this was more than what you bargained for. But that's not always the case, maybe you were doing a lot of backend work and cleanup, and that's work that's easily slips under the radar. That's where effort estimation comes in. Taking the time to look back on all the issues you were working on, and coming up with a total time spent on the issue helps you see how much work you've truly been putting in. It quantifies your effort in a way that's visible, and helps you look back and see truly how much effort you've put in.

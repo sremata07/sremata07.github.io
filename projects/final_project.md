@@ -1,8 +1,8 @@
 ---
 layout: project
 type: project
-image: img/Checker Game/checkers_thumbnail.jpg
-title: "Checker Game"
+image: img/Manoa Forums/landingPage.png
+title: "Manoa Forums - Final Project"
 date: 2026
 published: true
 labels:
